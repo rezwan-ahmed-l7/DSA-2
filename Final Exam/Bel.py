@@ -1,4 +1,3 @@
-
 def bellman_ford(n, edges):
     dist = [float('inf')] * (n + 1)
     dist[1] = 0
